@@ -1,0 +1,153 @@
+.header {
+    width: 100%;
+    height: 90px;
+    background-color: #3b5998;
+}
+
+body {
+    margin: 0;
+   font-family: Helvetica Neue , Helvetica,Arial, sans-serif;
+}
+
+.logo {
+    width: 50%;
+    padding:32px;
+    float: left;
+}
+
+.logo-text{
+    color: white;
+    text-decoration: none;
+    font-size: 35px;
+    font-weight: bold;
+    font-family: Helvetica Neue , Helvetica,Arial, sans-serif;
+    margin-left: 170px;
+}
+.login-label{
+    color: white;
+    font-size: 11px;
+}
+
+.birthday-label {
+    color: grey;
+    font-size: 15px;
+    display: block;
+    margin-top: 12px;
+}
+.gender{
+    color:grey;
+    font-size:15px;
+    
+}
+.login-controls{
+    margin-left:117px;
+}
+
+.login{
+    padding-top:14px;
+}
+.forgot{
+    color:#9cb4d8;
+    font-size:11px;
+    text-decoration:none;
+}
+.sub-btn{
+    background-color:#4267b2;
+    color:white;
+    border: 1px solid #29487d;
+    cursor: pointer;
+}
+.sub-btn:hover{
+   background:darkblue;
+}
+.left-section{
+    width:50%;
+    float:left;
+    padding-left: 61px;
+    padding-top: 31px;
+}
+.right-section{
+    width: 34%;
+    float: left;
+}
+
+.right-section input[type="text"] {
+    display: inline-block;
+    width: calc(50% - 8px);
+    margin: 0 8px 12px 0;
+    padding: 12px 10px;
+    border: 1px solid #ccd0d5;
+    border-radius: 6px;
+    background-color: #fff;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+/* Ensure radio buttons are inline and not stretched by the text-input rule */
+.right-section input[type="radio"]{
+    display: inline-block;
+    width: auto;
+    margin: 0 6px 0 0;
+    padding: 0;
+    vertical-align: middle;
+}
+
+.right-section input.second {
+    margin-right: 0;
+}
+
+.right-section .ph,
+.right-section .new {
+    width: 100%;
+    display: block;
+}
+
+.main-body{
+    background: linear-gradient(white,#D3D8E8) ;
+    width:100%;
+    height:700px;
+}
+.para{
+    font-weight: bold;
+    font-size: 28px;
+}
+.image{
+    width:581px;
+}
+
+/* Gender horizontal layout (Female, Male, Custom) */
+.gender{
+    color: #666;
+    font-size: 15px;
+    font-weight: 600;
+    display: inline-block;
+    margin-right: 12px;
+    vertical-align: middle;
+}
+
+.gender-inline{
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.gender-option{
+    display: inline-block;
+    margin-right: 18px;
+    font-size: 15px;
+    color: #222;
+}
+
+.gender-option input[type="radio"]{
+    margin-right: 8px;
+    vertical-align: middle;
+}
+.btn{
+    width: 186px;
+    height: 47px;
+    border: 1px solid;
+    background-color: forestgreen;
+    border-radius: 7px;
+    padding: 14px;
+    font-size:100px
+}
+
