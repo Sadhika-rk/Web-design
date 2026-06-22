@@ -83,7 +83,7 @@ body {
     box-sizing: border-box;
 }
 
-/* Ensure radio buttons are inline and not stretched by the text-input rule */
+
 .right-section input[type="radio"]{
     display: inline-block;
     width: auto;
@@ -147,7 +147,8 @@ body {
     border: 1px solid;
     background-color: forestgreen;
     border-radius: 7px;
-    padding: 14px;
-    font-size:100px
+    padding: 4px;
+    font-size:26px;
+    color: white;
 }
 
